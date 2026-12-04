@@ -2,9 +2,8 @@
 
 ## 1.0.0a10 (unreleased)
 
-
-- Nothing changed yet.
-
+- Bind the @@pdb view to a context, so that this package can co-exist with Products.PDBDebugMode.
+  [thet]
 
 ## 1.0.0a9 (2026-04-21)
 
