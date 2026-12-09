@@ -12,10 +12,9 @@
 
   <browser:page
       name="pdb"
-      for="*"
+      for="OFS.interfaces.ISimpleItem"
       class=".PdbView"
       permission="zope.Public"
       />
-
 
 </configure>
